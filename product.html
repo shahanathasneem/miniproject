@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <style>
+        body {
+            padding-top: 70px;
+        }
+
+        .card {
+            transform: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        .navbar .nav-link {
+            color: rgb(62, 143, 62);
+
+            transition: all 0.3s ease;
+
+
+        }
+
+        .navbar .nav-link:hover {
+            color: #0d130d;
+
+        }
+
+        .navbar .nav-link.active {
+            color: #0d130d;
+            font-size: larger;
+            background-color: transparent;
+            /* border-bottom: 2px solid green; */
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <!-- As a link -->
+    <nav id="navbar-example2" class="navbar bg-light navbar-light shadow-sm px-3 mb-3 fixed-top">
+        <a class="navbar-brand mx-5 fw-bold" href="index.html">Supermart</a>
+        <ul class="nav nav-pills ms-auto me-3">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html#home">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="index.html#categories">Categories</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="product.html">Products</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="index.html#offers">Offers</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="index.html#about">About Us</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="index.html#location">Location</a>
+            </li>
+
+
+
+        </ul>
+
+         <a href="cart.html"><button type="button" class="btn btn-outline-success btn-sm d-flex align-items-center gap-2"><img
+                src="images/cart.png" alt="" width="20px" height="20px"><span>Cart</span></button>
+</a>
+
+
+
+    </nav>
+
+    <section class="container">
+
+
+        <h3 class="text-center mb-4">Our Products</h3>
+
+        <h4 class="categories-title">fruits & vegetables</h4>
+        <div class="row g-4">
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/apple.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Apple</h5>
+                        <p class="card-text text-success">250 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/orange.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Orange</h5>
+                        <p class="card-text text-success">149 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/grapes.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Grapes</h5>
+                        <p class="card-text text-success">79 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/banana.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Banana</h5>
+                        <p class="card-text text-success">35 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/mango.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Mango</h5>
+                        <p class="card-text text-success">69 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/cherry.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Cherry</h5>
+                        <p class="card-text text-success">600 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/pappaya.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Papaya</h5>
+                        <p class="card-text text-success">25 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/brinjal.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Brinjal</h5>
+                        <p class="card-text text-success">24 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/cucumber.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Cucumber</h5>
+                        <p class="card-text text-success">20 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/cabage.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Cabbage</h5>
+                        <p class="card-text text-success">30 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/chilly.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">chilli</h5>
+                        <p class="card-text text-success">60 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/bitter.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Bitter Gourd</h5>
+                        <p class="card-text text-success">25 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/onion.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Onion</h5>
+                        <p class="card-text text-success">25 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/potato.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Potato</h5>
+                        <p class="card-text text-success">23 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/garlic.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Garlic</h5>
+                        <p class="card-text text-success">90 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/ginger.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Ginger</h5>
+                        <p class="card-text text-success">88 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/carrot.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">carrot</h5>
+                        <p class="card-text text-success">44 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/tomato.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Tomato</h5>
+                        <p class="card-text text-success">28 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h4 class="categories-title">Food & Grocery</h4>
+        <div class="row g-4">
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/rice.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Rice</h5>
+                        <p class="card-text text-success">48 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/atta.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Atta</h5>
+                        <p class="card-text text-success">95 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/flour.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Flour</h5>
+                        <p class="card-text text-success">55 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/dal.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Dal</h5>
+                        <p class="card-text text-success">140 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/cookingoil.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Cooking Oil</h5>
+                        <p class="card-text text-success">316 / ltr</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/ghee.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Ghee</h5>
+                        <p class="card-text text-success">750 / ltr</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/salt.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Salt</h5>
+                        <p class="card-text text-success">28 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/sugar.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Sugar</h5>
+                        <p class="card-text text-success">44 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/jaggery.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">jaggery</h5>
+                        <p class="card-text text-success"> 45 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/noodles.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">noodles</h5>
+                        <p class="card-text text-success">12 / packet</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/oats.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">oats</h5>
+                        <p class="card-text text-success">105 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/chickenmasala.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">chicken Masala</h5>
+                        <p class="card-text text-success">42 / 100g</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/tea.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Tea powder</h5>
+                        <p class="card-text text-success">115 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/pickles.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">pickles</h5>
+                        <p class="card-text text-success">150 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/coconutoil.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">coconut oil</h5>
+                        <p class="card-text text-success">450 / ltr</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/tomatoketchup.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Tomato ketchup</h5>
+                        <p class="card-text text-success"> 135 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/turmeric.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Turmeric Powder</h5>
+                        <p class="card-text text-success">280  / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/horlicks.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Horlicks</h5>
+                        <p class="card-text text-success">489 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h4 class="categories-title">Dairy Items</h4>
+        <div class="row g-4">
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/milk.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Milk</h5>
+                        <p class="card-text text-success">60 / ltr</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/egg.png" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Egg</h5>
+                        <p class="card-text text-success">6.00 / pcs</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/curd.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Curd</h5>
+                        <p class="card-text text-success"> 50 / ltr</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/paneer.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Paneer</h5>
+                        <p class="card-text text-success">450 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/butter.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Butter</h5>
+                        <p class="card-text text-success">320 / kg</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="card ">
+                    <img src="images/cheese.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                        style="object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Cheese</h5>
+                        <p class="card-text text-success">155/ 200g</p>
+                        <a href="#" class="btn btn-success">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+
+            <h4 class="categories-title">Beverages</h4>
+            <div class="row g-4">
+                <div class="col-6 col-md-2">
+                    <div class="card ">
+                        <img src="images/sevenup.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                            style="object-fit: contain;">
+                        <div class="card-body">
+                            <h5 class="card-title">Seven Up</h5>
+                            <p class="card-text text-success">50 / ltr</p>
+                            <a href="#" class="btn btn-success">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="card ">
+                        <img src="images/pepsi.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                            style="object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Pepsi</h5>
+                            <p class="card-text text-success">50 / ltr</p>
+                            <a href="#" class="btn btn-success">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="card ">
+                        <img src="images/mwater.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                            style="object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title">Mineral Water</h5>
+                            <p class="card-text text-success">13 / ltr</p>
+                            <a href="#" class="btn btn-success">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="card ">
+                        <img src="images/cola.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                            style="object-fit: contain;">
+                        <div class="card-body">
+                            <h5 class="card-title">cola</h5>
+                            <p class="card-text text-success"> 99 / ltr</p>
+                            <a href="#" class="btn btn-success">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2">
+                    <div class="card ">
+                        <img src="images/soda.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                            style="object-fit: contain;">
+                        <div class="card-body">
+                            <h5 class="card-title">Soda</h5>
+                            <p class="card-text text-success">20 / ltr</p>
+                            <a href="#" class="btn btn-success">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2">
+                    <div class="card ">
+                        <img src="images/lassi.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                            style="object-fit: contain;">
+                        <div class="card-body">
+                            <h5 class="card-title">Lassi</h5>
+                            <p class="card-text text-success">45 / ltr</p>
+                            <a href="#" class="btn btn-success">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2">
+                    <div class="card ">
+                        <img src="images/sprite,jpg.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                            style="object-fit: contain;">
+                        <div class="card-body">
+                            <h5 class="card-title">sprite</h5>
+                            <p class="card-text text-success">50 / ltr</p>
+                            <a href="#" class="btn btn-success">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <div class="card ">
+                        <img src="images/mshake.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                            style="object-fit: contain;">
+                        <div class="card-body">
+                            <h5 class="card-title">Milk Shakes</h5>
+                            <p class="card-text text-success">45 / 200ml</p>
+                            <a href="#" class="btn btn-success">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2">
+                    <div class="card ">
+                        <img src="images/lemonsoda.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                            style="object-fit: contain;">
+                        <div class="card-body">
+                            <h5 class="card-title">Lemon Soda</h5>
+                            <p class="card-text text-success">45 / ltr</p>
+                            <a href="#" class="btn btn-success">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2">
+                    <div class="card ">
+                        <img src="images/frooti.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                            style="object-fit: contain;">
+                        <div class="card-body">
+                            <h5 class="card-title">Frooti</h5>
+                            <p class="card-text text-success"> 77 / ltr</p>
+                            <a href="#" class="btn btn-success">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2">
+                    <div class="card ">
+                        <img src="images/pdrinks,jpg.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                            style="object-fit: contain;">
+                        <div class="card-body">
+                            <h5 class="card-title">Protein Drinks</h5>
+                            <p class="card-text text-success">70 / ltr</p>
+                            <a href="#" class="btn btn-success">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 class="categories-title">Snacks</h4>
+                <div class="row g-4">
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/potatochips,jpg.jpg" class="card-img-top" alt="..." width="300px"
+                                height="200px" style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Potato Chips</h5>
+                                <p class="card-text text-success">10 / packet</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/bananachips.jpg" class="card-img-top" alt="..." width="300px"
+                                height="200px" style="object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Banana Chips</h5>
+                                <p class="card-text text-success">280 / kg</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/mixture.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Mixture</h5>
+                                <p class="card-text text-success">160 / kg</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/murukku.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Murukku</h5>
+                                <p class="card-text text-success">128 / kg</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/marie biscuit.jpg" class="card-img-top" alt="..." width="300px"
+                                height="200px" style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Marie Biscuits</h5>
+                                <p class="card-text text-success">120/kg</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/cream biscuit.jpg" class="card-img-top" alt="..." width="300px"
+                                height="200px" style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Cream Biscuits</h5>
+                                <p class="card-text text-success">55 / packet</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/jackchips.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Jackfruit Chips</h5>
+                                <p class="card-text text-success">250 / kg</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/chocolatecookies.jpg" class="card-img-top" alt="..." width="300px"
+                                height="200px" style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Chocolate Cookies</h5>
+                                <p class="card-text text-success">120/kg</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/milkchoco.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Milk Chocolate</h5>
+                                <p class="card-text text-success">99 / packet</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/darkchocolate.jpg" class="card-img-top" alt="..." width="300px"
+                                height="200px" style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Dark Chocolate</h5>
+                                <p class="card-text text-success">170 / 150g</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/chocolatebar.jpg" class="card-img-top" alt="..." width="300px"
+                                height="200px" style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Chocolate Bars</h5>
+                                <p class="card-text text-success">18 / 18g</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/peanuts.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Roasted Peanuts</h5>
+                                <p class="card-text text-success">400 / kg</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/chikki.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Chikki</h5>
+                                <p class="card-text text-success">140 / 500g</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/cashew.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Cashew Nuts </h5>
+                                <p class="card-text text-success">600 / kg</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/achappam.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Achappam</h5>
+                                <p class="card-text text-success">40 / packet</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/popcorn.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Popcorn</h5>
+                                <p class="card-text text-success">20 / packet</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/cakes.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Cakes</h5>
+                                <p class="card-text text-success">1000 / kg</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/cupcake.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Cup Cakes</h5>
+                                <p class="card-text text-success">500 / kg</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h4 class="categories-title">Personal Care</h4>
+                <div class="row g-4">
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/bathsoap.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Bath Soap</h5>
+                                <p class="card-text text-success">50 / 3pcs</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/washing.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Washing Soap</h5>
+                                <p class="card-text text-success">100 / bar</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/handwash.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: cover;">
+                            <div class="card-body">
+                                <h5 class="card-title">Hand Wash</h5>
+                                <p class="card-text text-success">120 / ltr</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/shampoo.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Shampoo</h5>
+                                <p class="card-text text-success">125 / ltr</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/hairoil.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Hair Oil</h5>
+                                <p class="card-text text-success">450 / ltr</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/paste.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Toothpaste</h5>
+                                <p class="card-text text-success">62 / 100g</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/toothbrush.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Toothbrush</h5>
+                                <p class="card-text text-success">30/-</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/facewash.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Face Wash</h5>
+                                <p class="card-text text-success">150/-</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/facecream.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Face Cream</h5>
+                                <p class="card-text text-success">155/-</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-2">
+                        <div class="card ">
+                            <img src="images/talcumpowder.jpg" class="card-img-top" alt="..." width="300px"
+                                height="200px" style="object-fit: contain;">
+                            <div class="card-body">
+                                <h5 class="card-title">Talcum Powder</h5>
+                                <p class="card-text text-success">120/-</p>
+                                <a href="#" class="btn btn-success">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                    <h4 class="categories-title">Household</h4>
+                    <div class="row g-4">
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/floorcleaner.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Floor Cleaner</h5>
+                                    <p class="card-text text-success">50/-</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/bathroomcleaner.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: cover;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Bathroom Cleaner</h5>
+                                    <p class="card-text text-success">55/-</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/toiletcleaner.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: cover;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Toilet Cleaner</h5>
+                                    <p class="card-text text-success">60/-</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/glasscleaner.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Glass Cleaner</h5>
+                                    <p class="card-text text-success">60/-</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/dishwash.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">DishWash</h5>
+                                    <p class="card-text text-success">10/-</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/washingpowder.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Washing Powder</h5>
+                                    <p class="card-text text-success">100 / kg</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/liquiddetergent.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Liquid Detergent</h5>
+                                    <p class="card-text text-success">300 / ltr</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/fabricconditioner.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Fabric Conditioner</h5>
+                                    <p class="card-text text-success">120 / ltr</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/mop.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                    style="object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Mop</h5>
+                                    <p class="card-text text-success">240 /-</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/bucket.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                    style="object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Bucket</h5>
+                                    <p class="card-text text-success">410/-</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/broom.jpg" class="card-img-top" alt="..." width="300px" height="200px"
+                                    style="object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Broom</h5>
+                                    <p class="card-text text-success">120/-</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h4 class="categories-title">Frozen Foods</h4>
+                    <div class="row g-4">
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/ice cream.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">ice cream</h5>
+                                    <p class="card-text text-success">100/-</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/ice cream bar.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: cover;">
+                                <div class="card-body">
+                                    <h5 class="card-title">ice cream Bars</h5>
+                                    <p class="card-text text-success">20/-</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/frozen dessert.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: cover;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Frozen Desserts</h5>
+                                    <p class="card-text text-success">155/-</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-2">
+                            <div class="card ">
+                                <img src="images/greenpeas.jpg" class="card-img-top" alt="..." width="300px"
+                                    height="200px" style="object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Green Peas</h5>
+                                    <p class="card-text text-success">135 / kg</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                    </div>
+
+                </div>
+
+
+    </section>
+
+    <script>
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+        document.querySelectorAll(".add-to-cart").forEach(button => {
+            button.addEventListener("click", function (e) {
+                e.preventDefault();
+
+                const name = this.getAttribute("data-name");
+                const price = this.getAttribute("data-price");
+
+                const product = { name, price };
+
+                cart.push(product);
+
+                localStorage.setItem("cart", JSON.stringify(cart));
+
+                alert(name + " added to cart!");
+            });
+        });
+    </script>
+
+
+
+
+</body>
+
+</html>
